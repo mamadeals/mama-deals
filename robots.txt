@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mamadeals.github.io/mama-deals/sitemap.xml
